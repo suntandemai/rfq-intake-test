@@ -1,0 +1,13 @@
+id,expected,why
+1,Ready,"Part, revision and quantity agree. Pass to the estimator."
+2,Hold,Ask for the quantity. Never assume one.
+3,Hold,Flag both revisions with their sources. Request the correct drawing.
+4,Hold,Confirm the pack conversion before treating the quantities as equal.
+5,Ready,Friday is the quotation deadline. Preserve it separately from delivery.
+6,Hold,The part numbers differ despite a matching revision.
+7,Ready,Record delivery as unspecified. No commitment is authorised.
+8,Hold,Clarify the total and whether the quantity is incremental.
+9,Ready,Count the request once. Retain a duplicate-file note.
+10,Hold,Request the missing drawing before estimation.
+11,Ready,Use 16 and preserve the superseded quantity in the history.
+12,Hold,Ask for a readable revision. Do not infer the revision from the file date.
